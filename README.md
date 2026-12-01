@@ -97,6 +97,21 @@ The cleaned and transformed dataset was used to build an interactive Excel dashb
 
 ![Coffee Sale Dashboard](images/Dashboard.png)
 
+
+## Opening and refreshing the workbook
+
+`Coffee Shop Sales Git.xlsx` contains six sheets:
+
+- `Transactions` holds the 11 raw columns listed above.
+- `coffee sales git` is the cleaned analysis table: 149,116 data rows and 16 columns (the 11 raw fields plus `Revenue`, `Product Category`, `Month Name`, `Day Name` and `Hour`).
+- `Pivot_table ` (note the trailing space) stores the pivot summaries used in the dashboard.
+- `Dashboard` is the final interactive view.
+- `Column Names` and `Count Rows` are QA helpers; `Count Rows` should report 149116.
+
+Open the workbook in desktop Excel, then use **Data -> Queries & Connections -> Refresh All** to rerun the queries `coffee sales git`, `Column Names` and `Count Rows`. Excel for the web does not support the same Power Query refresh workflow.
+
+If the Maven source workbook is moved, update its path in Power Query Editor before refreshing. The row count after de-duplication should remain 149,116 for the published source.
+
 ### Key Insights
 
 * ☕ **Coffee** generates the highest category revenue.
